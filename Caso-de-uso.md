@@ -3,9 +3,12 @@
 Diagrama de caso de uso
 <img width="600" height="500" alt="casos-de-uso-biblioteca-digital" src="https://github.com/user-attachments/assets/925d80a4-ccbb-4d9d-9395-52a6520b229d" />
 
+
+
+
 ## Especificação de Caso de Uso: Adicionar comentário
 
-**Autor:** lavinia
+**Autor:** usuario
 
 **Descrição:** Permite que o usuário registre um comentário em uma obra da biblioteca digital.
 

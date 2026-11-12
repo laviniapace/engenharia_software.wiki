@@ -27,6 +27,6 @@ O principal critério de qualidade é a simplicidade. Disponibilizar as funçõe
 
 **etapas**
 
-tg1 - modelo de caso de uso
-tg1 - modelo de dominio
-tg3 - diagrama de sequencia do sistema 
+* tg1 - modelo de caso de uso
+* tg1 - modelo de dominio
+* tg3 - diagrama de sequencia do sistema 

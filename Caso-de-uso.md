@@ -39,7 +39,7 @@ Usuário cancela o comentário
 1. O sistema informa que o comentário não pode ser vazio.
 2. O caso de uso retorna ao passo 3.
 
-**Comentário acima do limite de caracteres**
+**Limite de caracteres**
 1. O sistema informa o limite máximo permitido.
 2. O caso de uso retorna ao passo 3.
 

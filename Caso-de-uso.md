@@ -30,7 +30,7 @@
 6. O sistema exibe o comentário publicado na página da obra.
 
 ### Fluxos alternativos
- **Usuário cancela o comentário **
+Usuário cancela o comentário
 1. O usuário desiste de publicar.
 2. O sistema descarta o texto e mantém a página da obra como estava.
 
@@ -43,6 +43,6 @@
 1. O sistema informa o limite máximo permitido.
 2. O caso de uso retorna ao passo 3.
 
-### Regras de negócio
+**Regras de negócio**
 - Apenas usuários autenticados podem comentar.
 - O comentário deve ter entre 1 e 500 caracteres.
